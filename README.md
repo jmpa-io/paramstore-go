@@ -9,7 +9,6 @@
 + 🍱 A Go abstraction over AWS SSM Parameter Store: https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-parameter-store.html.
 ```
 <a href="LICENSE" target="_blank"><img src="https://img.shields.io/github/license/jmpa-io/paramstore-go.svg" alt="GitHub License"></a>
-[![CI/CD](https://github.com/jmpa-io/paramstore-go/actions/workflows/cicd.yml/badge.svg)](https://github.com/jmpa-io/paramstore-go/actions/workflows/cicd.yml)
 [![Codecov](https://codecov.io/github/jmpa-io/paramstore-go/graph/badge.svg)](https://codecov.io/github/jmpa-io/paramstore-go)
 [![Build status](https://badge.buildkite.com/b58873eb2b81f42c3c8af0f1f5be587f646efd457a01fb4fbe.svg)](https://buildkite.com/jmpa-oss/paramstore-go)
 
