@@ -6,7 +6,7 @@ import (
 
 	"go.opentelemetry.io/otel"
 
-	"github.com/jmpa-io/paramstore"
+	"github.com/jmpa-io/paramstore-go"
 )
 
 type handler struct {
