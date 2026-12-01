@@ -8,9 +8,9 @@
 ```diff
 + 🍱 A Go abstraction over AWS SSM Parameter Store: https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-parameter-store.html.
 ```
-<a href="LICENSE" target="_blank"><img src="https://img.shields.io/github/license/jmpa-io/paramstore.svg" alt="GitHub License"></a>
-[![CI/CD](https://github.com/jmpa-io/paramstore/actions/workflows/cicd.yml/badge.svg)](https://github.com/jmpa-io/paramstore/actions/workflows/cicd.yml)
-[![Codecov](https://codecov.io/github/jmpa-io/paramstore/graph/badge.svg)](https://codecov.io/github/jmpa-io/paramstore)
+<a href="LICENSE" target="_blank"><img src="https://img.shields.io/github/license/jmpa-io/paramstore-go.svg" alt="GitHub License"></a>
+[![CI/CD](https://github.com/jmpa-io/paramstore-go/actions/workflows/cicd.yml/badge.svg)](https://github.com/jmpa-io/paramstore-go/actions/workflows/cicd.yml)
+[![Codecov](https://codecov.io/github/jmpa-io/paramstore-go/graph/badge.svg)](https://codecov.io/github/jmpa-io/paramstore-go)
 
 ## `Usage`
 
@@ -24,7 +24,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/jmpa-io/paramstore"
+	"github.com/jmpa-io/paramstore-go"
 )
 
 func main() {

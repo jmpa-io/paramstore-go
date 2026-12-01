@@ -1,4 +1,4 @@
-module github.com/jmpa-io/paramstore
+module github.com/jmpa-io/paramstore-go
 
 go 1.26.0
 

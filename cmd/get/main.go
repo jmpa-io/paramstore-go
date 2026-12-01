@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/jmpa-io/paramstore"
+	"github.com/jmpa-io/paramstore-go"
 )
 
 func main() {

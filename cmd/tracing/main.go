@@ -14,7 +14,7 @@ import (
 	"go.opentelemetry.io/otel/sdk/trace"
 	semconv "go.opentelemetry.io/otel/semconv/v1.17.0"
 
-	"github.com/jmpa-io/paramstore"
+	"github.com/jmpa-io/paramstore-go"
 )
 
 var (
