@@ -10,7 +10,7 @@
 ```
 <a href="LICENSE" target="_blank"><img src="https://img.shields.io/github/license/jmpa-io/paramstore-go.svg" alt="GitHub License"></a>
 [![Codecov](https://codecov.io/github/jmpa-io/paramstore-go/graph/badge.svg)](https://codecov.io/github/jmpa-io/paramstore-go)
-[![Build status](https://badge.buildkite.com/b58873eb2b81f42c3c8af0f1f5be587f646efd457a01fb4fbe.svg)](https://buildkite.com/jmpa-oss/paramstore-go)
+[![Build status](https://badge.buildkite.com/f0c49baae648785625332de72bdeefff4e6f56b34ad380f8ae.svg)](https://buildkite.com/jmpa-io/paramstore-go)
 
 ## `Usage`
 
