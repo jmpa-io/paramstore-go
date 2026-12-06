@@ -10,7 +10,8 @@
 ```
 <a href="LICENSE" target="_blank"><img src="https://img.shields.io/github/license/jmpa-io/paramstore-go.svg" alt="GitHub License"></a>
 [![Codecov](https://codecov.io/github/jmpa-io/paramstore-go/graph/badge.svg)](https://codecov.io/github/jmpa-io/paramstore-go)
-[![Build status](https://badge.buildkite.com/f0c49baae648785625332de72bdeefff4e6f56b34ad380f8ae.svg)](https://buildkite.com/jmpa-io/paramstore-go)
+[![Buildkite](https://badge.buildkite.com/f0c49baae648785625332de72bdeefff4e6f56b34ad380f8ae.svg?branch=main)](https://buildkite.com/jmpa-io/paramstore-go)
+[![GitHub Actions](https://github.com/jmpa-io/paramstore-go/actions/workflows/cicd.yml/badge.svg?branch=main)](https://github.com/jmpa-io/paramstore-go/actions/workflows/cicd.yml)
 
 ## `Usage`
 
